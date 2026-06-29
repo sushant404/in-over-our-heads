@@ -950,6 +950,8 @@ html.fonts-fallback body{font-size:16px;}
     <h1 class="rail-title"><em>In Over Our Heads</em><br>The Mental Demands of Modern Life</h1>
 
     <ul class="curriculum-map" id="curriculumMap">
+      <li><a class="cm-link cm-prologue" data-target="cover" href="#cover"><span class="cm-num">—</span> Cover</a></li>
+      <li><a class="cm-link cm-prologue" data-target="author-bio" href="#author-bio"><span class="cm-num">—</span> About the Author</a></li>
       <li><a class="cm-link cm-prologue" data-target="prologue" href="#prologue"><span class="cm-num">—</span> Prologue</a></li>
 
       <li class="cm-part">
@@ -992,6 +994,54 @@ html.fonts-fallback body{font-size:16px;}
   <!-- ============== MAIN READING COLUMN ============== -->
   <main class="main">
     <div class="reading" id="readingCol">
+      <!-- ============== COVER / TITLE PAGE ============== -->
+      <section class="chapter hero" id="cover" data-section="cover" style="min-height:calc(100vh - 128px);display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;padding:10vh 0 48px;margin-bottom:0;">
+        <div style="flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;width:100%;max-width:560px;">
+          <h1 style="font-size:clamp(36px,6vw,56px);margin-bottom:16px;"><em>In Over Our Heads</em></h1>
+          <div class="hero-sub" style="font-size:clamp(17px,2.5vw,22px);margin-bottom:36px;">The Mental Demands of Modern Life</div>
+
+          <div class="diagram-frame" style="margin:8px 0 32px;width:100%;">
+<svg width="640" height="600" viewBox="0 0 640 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="spiralTitleCover"><title id="spiralTitleCover">Ornamental diagram of the Five Orders of Consciousness as four nested, widening arcs.</title>
+  <g>
+    <path d="M 320.00 245.00 A 75.00 75.00 0 1 1 249.52 345.65" stroke="#b85c38" stroke-width="13" fill="none" stroke-linecap="round" opacity="0.92"/>
+    <path d="M 292.29 447.01 A 130.00 130.00 0 1 1 448.83 302.60" stroke="#c08a2c" stroke-width="13" fill="none" stroke-linecap="round" opacity="0.92"/>
+    <path d="M 397.06 151.81 A 185.00 185.00 0 1 1 135.60 305.11" stroke="#3b6e8f" stroke-width="13" fill="none" stroke-linecap="round" opacity="0.92"/>
+    <path d="M 175.82 511.87 A 240.00 240.00 0 1 1 549.61 389.86" stroke="#5b4b8a" stroke-width="13" fill="none" stroke-linecap="round" opacity="0.92"/>
+    <circle cx="249.52" cy="345.65" r="6" fill="#b85c38"/>
+    <circle cx="448.83" cy="302.60" r="6" fill="#c08a2c"/>
+    <circle cx="135.60" cy="305.11" r="6" fill="#3b6e8f"/>
+    <circle cx="549.61" cy="389.86" r="6" fill="#5b4b8a"/>
+    <circle cx="320" cy="320" r="3.5" fill="#1c1b19"/>
+  </g>
+</svg>
+          </div>
+
+          <div style="font-family:var(--display);font-size:clamp(18px,2.5vw,22px);font-weight:500;margin-bottom:10px;color:var(--ink);">Robert Kegan</div>
+          <div style="font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;color:var(--ink-soft);">Harvard University Press · 1994</div>
+        </div>
+
+        <a href="#prologue" data-jump="prologue" style="font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);text-decoration:none;border-bottom:1px dotted var(--rule);padding-bottom:2px;margin-top:32px;cursor:pointer;">Scroll to begin ↓</a>
+      </section>
+
+      <!-- ============== AUTHOR BIO ============== -->
+      <section class="chapter" id="author-bio" data-section="author-bio">
+        <div class="eyebrow"><span>Front matter</span></div>
+        <h1 class="ch-title">Robert Kegan</h1>
+        <div class="ch-subtitle">About the author of <em>In Over Our Heads</em></div>
+
+        <div class="case-panel">
+          <div class="case-panel-head"><span class="ci-label">About the author</span></div>
+          <p>Robert Kegan (born 1946) is an American developmental psychologist whose work asks a deceptively simple question: not just what we know, but <em>how</em> the mind is structured to know it — and what happens when life outgrows that structure. He earned his PhD at Harvard and taught there for forty years at the Harvard Graduate School of Education, retiring in 2016 as the William and Miriam Meehan Professor of Adult Learning and Professional Development.</p>
+          <p>His major theoretical framework is subject-object theory, the constructive-developmental account he first laid out in <em>The Evolving Self</em> (1982). Where that book mapped the architecture of human development across the lifespan, <em>In Over Our Heads</em> (1994) — the book this guide covers — turns the lens squarely on adulthood: what modern life quietly demands of a grown mind, and why so many capable adults feel, precisely, in over their heads.</p>
+          <p style="margin-bottom:0;">Kegan later co-authored <em>Immunity to Change</em> (2009) with Lisa Laskow Lahey, translating his developmental framework into a practical method for individuals and organizations, and <em>An Everyone Culture</em> (2016). Read him for the theory here; reach for those books when you want the applied toolkit.</p>
+        </div>
+
+        <nav class="chapter-footer-nav" aria-label="Chapter navigation">
+          <a class="cfn-link prev" href="#cover" data-jump="cover"><span class="cfn-label">&larr; Previous</span><span class="cfn-title">Cover</span></a>
+          <a class="cfn-link next" href="#prologue" data-jump="prologue"><span class="cfn-label">Next &rarr;</span><span class="cfn-title">Prologue</span></a>
+        </nav>
+      </section>
+
       <!-- ============== HERO / PROLOGUE ============== -->
       <section class="chapter hero" id="prologue" data-section="prologue">
         <div class="hero-kicker">A Study Guide</div>
@@ -1233,7 +1283,7 @@ html.fonts-fallback body{font-size:16px;}
         </div>
 
         <nav class="chapter-footer-nav" aria-label="Chapter navigation">
-          <div></div>
+          <a class="cfn-link prev" href="#author-bio" data-jump="author-bio"><span class="cfn-label">&larr; Previous</span><span class="cfn-title">About the Author</span></a>
           <a class="cfn-link next" href="#ch1" data-jump="ch1"><span class="cfn-label">Next &rarr;</span><span class="cfn-title">Ch 1 · Hidden Curriculum of Youth</span></a>
         </nav>
 
@@ -2247,7 +2297,9 @@ const links = Array.from(document.querySelectorAll('.cm-link'));
 const progressFill = document.getElementById('progressFill');
 
 const sectionMeta = {
-  prologue: {title:'Prologue', color:'var(--ink-soft)'},
+  cover:      {title:'Cover', color:'var(--ink-soft)'},
+  'author-bio': {title:'About the Author', color:'var(--ink-soft)'},
+  prologue:   {title:'Prologue', color:'var(--ink-soft)'},
   ch1:      {title:'Ch 1 · Hidden Curriculum of Youth', color:'var(--o3)'},
   ch2:      {title:'Ch 2 · Coaching the Curriculum', color:'var(--o3)'},
   ch3:      {title:'Ch 3 · Parenting', color:'var(--o4)'},
